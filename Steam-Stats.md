@@ -32,3 +32,6 @@ It comes with 2 Features:
   * playtime_2weeks
   * img_icon_url
 * Same implementation here as well for the conversion of html code to png for embedding it to markdown file
+
+***
+Examples for these features can be found [here](https://github.com/Nicconike/Steam-Stats/blob/master/README.md#samples-from-my-steam-account)
