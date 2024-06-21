@@ -1,4 +1,4 @@
-Welcome to the Steam-Stats Wiki!
+**Welcome to the Steam-Stats Wiki!**
 
 Here you can read and know about this GitHub Repo's Features
 
