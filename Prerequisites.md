@@ -1,4 +1,4 @@
-Wiki page for the explanation of [Prerequisites](https://github.com/Nicconike/Steam-Stats/blob/master/README.md#prerequisites) in a detailed manner
+Wiki Page for the explanation of [Prerequisites](https://github.com/Nicconike/Steam-Stats/blob/master/README.md#prerequisites) in a detailed manner
 
 ***
 ## Steam Web API Key
