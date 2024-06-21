@@ -2,6 +2,13 @@ Welcome to the Steam-Stats Wiki!
 
 Here you can read and know about this GitHub Repo's Features
 
+## Table of Contents
+
+* [Home](https://github.com/Nicconike/Steam-Stats/wiki)
+* [Prerequisites](https://github.com/Nicconike/Steam-Stats/wiki/Prerequisites)
+* [Steam Stats](https://github.com/Nicconike/Steam-Stats/wiki/Steam-Stats)
+* [Steam Workshop Stats](https://github.com/Nicconike/Steam-Stats/wiki/Steam-Workshop-Stats)
+
 Steam Stats uses [Steam Web API](https://developer.valvesoftware.com/wiki/Steam_Web_API) to fetch steam user data from their steam account using a [Steam Web API key](https://steamcommunity.com/dev/apikey), Steam ID and processes that data to generate 2 cards as below:
 * Steam User Stats
 * Recently Played Games (in last 2 weeks)
