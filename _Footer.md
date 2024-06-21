@@ -1,1 +1,1 @@
-Created with Game Sense & ❤️ by [Nicconike](https://github.com/Nicconike)
+Created with Game Sense & ❤️ by [Nicco](https://github.com/Nicconike)
