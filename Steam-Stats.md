@@ -1,4 +1,4 @@
-##### Page for the explanation for Steam Stats
+Page for the explanation for Steam Stats
 
 ***
 ## Steam Stats
