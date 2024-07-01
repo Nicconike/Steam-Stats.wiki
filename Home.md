@@ -8,6 +8,7 @@ Here you can read and know about this GitHub Repo's Features
 * [Prerequisites](https://github.com/Nicconike/Steam-Stats/wiki/Prerequisites)
 * [Steam Stats](https://github.com/Nicconike/Steam-Stats/wiki/Steam-Stats)
 * [Steam Workshop Stats](https://github.com/Nicconike/Steam-Stats/wiki/Steam-Workshop-Stats)
+* [FAQ!](https://github.com/Nicconike/Steam-Stats/wiki/FAQ%E2%81%89%EF%B8%8F)
 
 Steam Stats uses [Steam Web API](https://developer.valvesoftware.com/wiki/Steam_Web_API) to fetch steam user data from their steam account using a [Steam Web API key](https://steamcommunity.com/dev/apikey), Steam ID and processes that data to generate 2 cards as below:
 * Steam User Stats
