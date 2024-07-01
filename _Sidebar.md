@@ -1,0 +1,5 @@
+* [Home](https://github.com/Nicconike/Steam-Stats/wiki)
+* [Prerequisites](https://github.com/Nicconike/Steam-Stats/wiki/Prerequisites)
+* [Steam Stats](https://github.com/Nicconike/Steam-Stats/wiki/Steam-Stats)
+* [Steam Workshop Stats](https://github.com/Nicconike/Steam-Stats/wiki/Steam-Workshop-Stats)
+* [FAQ!](https://github.com/Nicconike/Steam-Stats/wiki/FAQ%E2%81%89%EF%B8%8F)
