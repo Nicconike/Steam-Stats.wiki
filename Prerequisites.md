@@ -2,7 +2,7 @@ Wiki Page for the explanation of [Prerequisites](https://github.com/Nicconike/St
 
 ***
 
-Table of Contents
+### Table of Contents
 1. [Steam Web API Key](#Steam-Web-API-Key)
 2. [Markdown Comments](#Markdown-Comments)
 3. [Steam ID](#Steam-ID)
