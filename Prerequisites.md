@@ -15,13 +15,6 @@ Wiki Page for the explanation of [Prerequisites](https://github.com/Nicconike/St
 * Copy the generated API key and save it in the GitHub Repo Secrets
 ![Repo Secrets](https://github.com/Nicconike/Steam-Stats/assets/38905025/6d1a2f57-5c53-4f32-b16d-8e0ed85c3ed9)
 ***
-## GitHub API Token
-* Please refer [this](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic) GitHub doc on how to create and manage personal access tokens(classic)
-* Generate new classic PAT by **_only selecting repo and workflow_** access scopes
-* After token creation add it to your repo secrets just like the API key
-
-**Note:** By default GitHub Actions provides a token as GITHUB_TOKEN as well
-***
 ## Markdown Comments
 * **Steam User Stats** - Add below comments in your readme file to get Steam Account Stats & Recently Played Games where you want the steam stats to be generated and embedded on
   ```md
