@@ -1,6 +1,14 @@
 Wiki Page for the explanation of [Prerequisites](https://github.com/Nicconike/Steam-Stats/blob/master/README.md#prerequisites) in a detailed manner
 
 ***
+
+Table of Contents
+1. [Steam Web API Key](#Steam-Web-API-Key)
+2. [Markdown Comments](#Markdown-Comments)
+3. [Steam ID](#Steam-ID)
+4. [Steam Custom ID](#Steam-Custom-ID)
+
+***
 ## Steam Web API Key
 * Open [this](https://steamcommunity.com/dev) link in a new browser tab.
 * You will see a webpage like below. Now click on the highlighted text as shown in the screenshot below. You can click on any one of the 3 highlighted ways to continue
