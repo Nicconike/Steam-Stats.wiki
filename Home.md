@@ -1,4 +1,6 @@
-**Welcome to the Steam-Stats Wiki!**
+## Welcome to the Steam-Stats Wiki!
+
+### *Please goto the Official Documentation to stay updated by clicking [here](https://nicconike.github.io/Steam-Stats/)*
 
 Here you can read and know about this GitHub Repo's Features
 
